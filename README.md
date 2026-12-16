@@ -567,4 +567,4 @@ Specialized in:
 # 📄 License
 
 
-This project is currently private.
+This project is currently public.
